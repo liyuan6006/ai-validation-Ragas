@@ -1,0 +1,5 @@
+Employees can expense meals up to $75.
+
+Flights above $2000 require VP approval.
+
+International travel requires manager approval.
